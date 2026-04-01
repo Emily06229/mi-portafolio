@@ -1,0 +1,59 @@
+.portfolio-card {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff; /* Fondo blanco para que resalte el rosa */
+  border-radius: 20px; /* Bordes más redondeados y suaves */
+  box-shadow: 0 10px 30px rgba(255, 182, 193, 0.3); /* Sombra suave con tinte rosa */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  border-top: 10px solid #ff69b4; /* Borde superior fucsia vibrante */
+  border-bottom: 2px solid #ffb6c1; /* Borde inferior rosa pastel suave */
+}
+
+h1 { 
+  color: #c71585; /* Rosa medio (MediumVioletRed) para el nombre principal */
+  margin-bottom: 5px; 
+  font-size: 2.2rem;
+}
+
+.subtitle { 
+  color: #db7093; /* Rosa pálido (PaleVioletRed) para el subtítulo */
+  font-weight: bold; 
+  margin-bottom: 25px; 
+  font-size: 1rem;
+}
+
+.content { 
+  margin: 25px 0; 
+  border-top: 2px dashed #ffb6c1; /* Línea divisoria rosa pastel discontinua */
+  padding-top: 25px; 
+  background-color: #fff0f5; /* Fondo rosa muy pálido (LavenderBlush) para la sección central */
+  border-radius: 10px;
+  padding-bottom: 15px;
+}
+
+h3 {
+  color: #c71585; /* Rosa medio para el título de la sección */
+  margin-top: 0;
+}
+
+.content p {
+  color: #db7093; /* Rosa pálido para el texto descriptivo */
+}
+
+.badge { 
+  background: #ff69b4; /* Fondo fucsia vibrante (HotPink) para el badge */
+  color: white; /* Texto blanco para máximo contraste */
+  padding: 8px 18px; 
+  border-radius: 25px; 
+  font-size: 0.85rem; 
+  font-weight: bold;
+  box-shadow: 0 3px 6px rgba(199, 21, 133, 0.2); /* Sombra suave fucsia */
+}
+
+footer { 
+  font-size: 0.8rem; 
+  color: #db7093; /* Rosa pálido para el pie de página */
+  margin-top: 25px; 
+}
